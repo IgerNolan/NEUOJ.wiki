@@ -1,7 +1,4 @@
     #include <stdio.h>
-
-    #define 编程 快乐
-
     int main() {
 
         int proficiency;
